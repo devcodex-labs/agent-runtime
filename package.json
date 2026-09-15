@@ -1,0 +1,48 @@
+{
+  "name": "@devcodex-labs/agent-runtime",
+  "version": "0.1.0",
+  "description": "Composable runtime primitives for agent task execution, tools, events, state, and recovery.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "pretest": "npm run build",
+    "test": "node --test test",
+    "pack:dry-run": "npm pack --dry-run",
+    "verify:version": "node scripts/verify-version.mjs"
+  },
+  "keywords": [
+    "agent",
+    "runtime",
+    "tools",
+    "workflow",
+    "state-machine"
+  ],
+  "author": "devcodex-labs",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/devcodex-labs/agent-runtime#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/devcodex-labs/agent-runtime.git"
+  },
+  "bugs": {
+    "url": "https://github.com/devcodex-labs/agent-runtime/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.0",
+    "typescript": "^5.9.2"
+  }
+}
