@@ -14,7 +14,7 @@
     "build": "tsc -p tsconfig.json",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "pretest": "npm run build",
-    "test": "node --test test",
+    "test": "node --test",
     "pack:dry-run": "npm pack --dry-run",
     "verify:version": "node scripts/verify-version.mjs"
   },
